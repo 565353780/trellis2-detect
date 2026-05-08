@@ -1,5 +1,5 @@
 cd ..
-git clone --depth 1 https://github.com/EasternJournalist/utils3d.git
+git clone https://github.com/EasternJournalist/utils3d.git
 git clone --depth 1 -b v2.8.3 https://github.com/Dao-AILab/flash-attention.git
 git clone --depth 1 https://github.com/NVlabs/nvdiffrast.git
 git clone --depth 1 -b renderutils https://github.com/JeffreyXiang/nvdiffrec.git
@@ -15,9 +15,7 @@ pip install imageio imageio-ffmpeg tqdm easydict opencv-python-headless ninja \
   trimesh transformers gradio==6.0.1 tensorboard pandas lpips zstandard \
   pillow-simd kornia timm
 
-cd utils3d
-git checkout 9a4eb15e4021b67b12c460c7057d642626897ec8
-cd ..
+git -C utils3d checkout 9a4eb15e4021b67b12c460c7057d642626897ec8
 
 pip install ./utils3d --no-build-isolation
 pip install ./flash-attention --no-build-isolation
