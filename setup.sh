@@ -12,8 +12,9 @@ pip3 install torch torchvision torchaudio \
   --index-url https://download.pytorch.org/whl/cu124
 
 pip install imageio imageio-ffmpeg tqdm easydict opencv-python-headless ninja \
-  trimesh transformers gradio==6.0.1 tensorboard pandas lpips zstandard \
-  pillow-simd kornia timm
+  trimesh transformers tensorboard pandas lpips zstandard pillow-simd kornia timm
+
+pip install gradio==6.0.1
 
 git -C utils3d checkout 9a4eb15e4021b67b12c460c7057d642626897ec8
 
